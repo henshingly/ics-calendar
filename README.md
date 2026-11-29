@@ -15,7 +15,7 @@ Entpacke das Paket in das LMO-Hauptverzeichnis (die Ordner `addon/`, `lang/`, `c
 
 ## Link in der Tabelle und Schalter pro Liga
 
-Der aktuelle LMO (lmo_php8, ab Commit `26317f7`) bringt die nötigen Anbindungen bereits mit und aktiviert sie automatisch, sobald `addon/ics/lmo-ics.php` vorhanden ist. Dieses Paket enthält deshalb **keine geänderten LMO-Dateien** mehr, sondern nur das Addon, die Texte, die Einstellungen und das Symbol `img/ics.svg`.
+Voraussetzung ist der [LMO](https://github.com/henshingly/lmo_php8) **ab Version 4.2.0**. Er bringt die nötigen Anbindungen bereits mit und aktiviert sie automatisch, sobald `addon/ics/lmo-ics.php` vorhanden ist. Dieses Paket enthält deshalb **keine geänderten LMO-Dateien** mehr, sondern nur das Addon, die Texte, die Einstellungen und das Symbol `img/ics.svg`.
 
 | Was | Wo |
 |---|---|
@@ -26,7 +26,7 @@ Der aktuelle LMO (lmo_php8, ab Commit `26317f7`) bringt die nötigen Anbindungen
 
 Bestehende Ligen haben den Link zunächst **aus**; der Administrator schaltet ihn je Liga ein. Ohne installiertes Addon ändert sich nichts an der Anzeige. Die Texte dazu stehen in `lang/ics/` (Nummern 022–024; 025 und 026 gehören zur ICS-Seite).
 
-**Ältere LMO-Versionen:** Ohne diese Anbindungen funktioniert die ICS-Seite weiterhin, aber es gibt keinen Link in der Tabelle und keinen Schalter. Für ältere Stände liegt im Repository (nicht im Release-Paket) die Datei `AENDERUNGEN_LMO-Dateien.patch` mit den Änderungen an `lmo-openfile.php`, `lmo-savefile.php`, `lmo-adminbasic.php`, `lmo-adminnew.php` und `lmo-showtable.php`.
+**Ältere LMO-Versionen (vor 4.2.0, nicht unterstützt):** Ohne diese Anbindungen funktioniert die ICS-Seite weiterhin, aber es gibt keinen Link in der Tabelle und keinen Schalter. Für ältere Stände liegt im Repository (nicht im Release-Paket) die Datei `AENDERUNGEN_LMO-Dateien.patch` mit den Änderungen an `lmo-openfile.php`, `lmo-savefile.php`, `lmo-adminbasic.php`, `lmo-adminnew.php` und `lmo-showtable.php`.
 
 **Achtung bei Updates:** Das Paket enthält keine LMO-Dateien. Der Release 1.1 enthält dagegen die fünf geänderten Dateien; wer ihn über einen neueren LMO legt, überschreibt die Anbindungen im Kern wieder.
 
