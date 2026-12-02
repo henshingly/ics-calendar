@@ -13,6 +13,11 @@ Das Addon erzeugt aus einer LMO-Liga eine **ICS-Kalenderdatei** (Liga wählen �
 
 Entpacke das Paket in das LMO-Hauptverzeichnis (die Ordner `addon/`, `lang/`, `config/` und `img/` werden ergänzt).
 
+## Voraussetzungen
+
+- PHP 8.2 oder neuer (wie der LMO)
+- PHP-Erweiterungen `mbstring`, `iconv` und `ctype` (`ctype` ist normalerweise vorinstalliert)
+
 ## Link in der Tabelle und Schalter pro Liga
 
 Voraussetzung ist der [LMO](https://github.com/henshingly/lmo_php8) **ab Version 4.2.0**. Er bringt die nötigen Anbindungen bereits mit und aktiviert sie automatisch, sobald `addon/ics/lmo-ics.php` vorhanden ist. Dieses Paket enthält deshalb **keine geänderten LMO-Dateien** mehr, sondern nur das Addon, die Texte, die Einstellungen und das Symbol `img/ics.svg`.
