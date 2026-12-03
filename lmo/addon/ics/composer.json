@@ -1,0 +1,23 @@
+{
+    "name": "henshingly/ics-calendar",
+    "type": "lmo-addon",
+    "description": "ICS calendar export for the LMO",
+    "homepage": "https://github.com/henshingly/ics-calendar",
+    "license": "GPL-2.0-only",
+    "authors": [
+        {
+            "name": "Henshingly",
+            "homepage": "https://www.vest-sport.de",
+            "role": "Developer"
+        }
+    ],
+    "require": {
+        "php": ">=8.2.0",
+        "ext-mbstring": "*",
+        "ext-iconv": "*",
+        "ext-ctype": "*"
+    },
+    "extra": {
+        "display-name": "ICS-Kalender"
+    }
+}
